@@ -20,7 +20,7 @@ To get Monzo working with this app, you need to set up webhooks. To do that, fol
 
 1) Login to https://developers.monzo.com with your Monzo account.
 2) Click "Register webhook" on the left
-3) Paste the Heroku URL from above into the "URL" value of the Request Body, followed by /webhook. For example: "https://scott-monzo-to-ynab.herokuapps.com/monzo
+3) Paste the Heroku URL from above into the "URL" value of the Request Body, followed by /monzo. For example: "https://scott-monzo-to-ynab.herokuapps.com/monzo
 
 ### Starling
 
