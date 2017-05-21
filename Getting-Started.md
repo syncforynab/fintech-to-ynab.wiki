@@ -1,6 +1,8 @@
-The easiest way to install Fintech to YNAB is by using Heroku.
+# Deploy the App
 
-# Deploy the app to Heroku
+### Heroku
+
+The easiest way to install Fintech to YNAB is by using Heroku.
 
 1) Click this link to launch the app on [Heroku](https://heroku.com/deploy?template=https://github.com/scottrobertson/fintech-to-ynab)
 2) Give the app a name. For example: "scott-fintech-to-ynab"
