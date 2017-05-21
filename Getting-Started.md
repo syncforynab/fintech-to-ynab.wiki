@@ -31,7 +31,7 @@ We are waiting for Starling to support Personal Webhooks. Once that is done, thi
 - SKIP_AUTO_CLEAR: By default, we mark transactions in your account's currency as cleared, this allows you to skip that (Monzo only)
 - SKIP_EMOJI: By default, we include the emoji from Monzo in the YNAB description. This skips that. (Monzo only)
 - SKIP_TAGS: By default, we include the hashtags from Monzo in the YNAB description. This skips that. (Monzo only)
-- URL_SECRET: This is a secret used for the webhooks endpoint.
+- URL_SECRET: This is a secret used for the webhooks endpoint. See [here](#url-secret) for details.
 - STARLING_YNAB_ACCOUNT: Your YNAB account name used by Starling
 - MONZO_YNAB_ACCOUNT: Your YNAB account name used by Monzo
 - YNAB_BUDGET: Your YNAB budget name
