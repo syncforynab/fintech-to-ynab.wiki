@@ -20,8 +20,24 @@ To get Monzo working with this app, you need to set up webhooks. To do that, fol
 
 1) Login to https://developers.monzo.com with your Monzo account.
 2) Click "Register webhook" on the left
-3) Paste the Heroku URL from above into the "url" value of the Request Body, followed by /webhook. For example: "https://scott-monzo-to-ynab.herokuapps.com/webhook
+3) Paste the Heroku URL from above into the "URL" value of the Request Body, followed by /webhook. For example: "https://scott-monzo-to-ynab.herokuapps.com/monzo
 
 ### Starling
 
-We are waiting for Starling to support Personal Webhooks. Once that is done, things should be read to roll!
+We are waiting for Starling to support Personal Webhooks. Once that is done, things should be ready to roll!
+
+# Environment Variables
+
+- SKIP_AUTO_CLEAR: By default, we mark transactions in your account's currency as cleared, this allows you to skip that (Monzo only)
+- SKIP_EMOJI: By default, we include the emoji from Monzo in the YNAB description. This skips that. (Monzo only)
+- SKIP_TAGS: By default, we include the hashtags from Monzo in the YNAB description. This skips that. (Monzo only)
+- URL_SECRET: This is a secret used for the webhooks endpoint.
+- STARLING_YNAB_ACCOUNT: Your YNAB account name used by Starling
+- MONZO_YNAB_ACCOUNT: Your YNAB account name used by Monzo
+- YNAB_BUDGET: Your YNAB budget name
+- YNAB_USERNAME: Your YNAB username (email)
+- YNAB_PASSWORD: Your YNAB password
+
+# URL Secret
+
+This is used to verify that the webhook is coming from your bank. To use it, please set the URL_SECRET environment variable to a random string, and then append `?secret=THAT_STRING` to the webhook URL when adding it to your bank.
