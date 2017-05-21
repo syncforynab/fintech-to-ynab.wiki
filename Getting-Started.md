@@ -19,5 +19,3 @@ To get Monzo working with this app, you need to set up webhooks. To do that, fol
 # Starling
 
 We are waiting for Starling to support Personal Webhooks. Once that is done, things should be read to roll!
-
-That should be it!
