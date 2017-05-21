@@ -24,7 +24,7 @@ To get Monzo working with this app, you need to set up webhooks. To do that, fol
 
 ### Starling
 
-We are waiting for Starling to support Personal Webhooks. Once that is done, things should be ready to roll!
+We are waiting for Starling to support Personal Webhooks. Once that is done, things should be ready to roll! You can follow the progress [here](https://github.com/scottrobertson/fintech-to-ynab/issues/23).
 
 # Environment Variables
 
