@@ -1,3 +1,5 @@
+fintech-to-ynab is a web app, which needs to be hosted somewhere with internet access (so that Monzo or Starling can send requests to it). Below are some instructions on how to get started with it.
+
 # Deploy the App
 
 ### Heroku
