@@ -1,7 +1,5 @@
 Fintech to YNAB is a web app, which needs to be hosted somewhere with internet access (if you wish to use Monzo webhooks). Below are some instructions on how to get started with it.
 
-# Deploy the App
-
 ### Local
 
 If you just want to use imports and not webhooks from Monzo, then you can just run this locally. You will need Ruby installed, but once you have that all you need to do is:
