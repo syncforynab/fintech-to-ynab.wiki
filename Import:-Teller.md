@@ -10,7 +10,7 @@ ap Import::Teller.new(teller_access_token, nil, nil).accounts
 
 This will give you a list of accounts. Take the `id` of the one you want.
 
-Next you need to [get your YNAB account ID](https://github.com/scottrobertson/fintech-to-ynab/wiki/Getting-Your-YNAB-Account-ID)
+Next you need to [get your YNAB account ID](https://github.com/scottrobertson/fintech-to-ynab/wiki/YNAB-Account-ID)
 
 
 Once you have that, run the following to import your data:
