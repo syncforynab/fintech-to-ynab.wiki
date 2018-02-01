@@ -6,6 +6,6 @@ To import your Monzo bank history, you will need a Monzo personal access token, 
 
 To import your Monzo history, just run the following:
 
-```
+```ruby
 Import::Monzo.new(monzo_access_token, monzo_account_id, ynab_account_id).import
 ```
