@@ -10,7 +10,8 @@ ap Import::Teller.new(teller_access_token, nil, nil).accounts
 
 This will give you a list of accounts. Take the `id` of the one you want.
 
-Next you need to get the YNAB account id for that account. You can get your YNAB account by selecting your Starling account in YNAB, and grabbing it from the URL (it's the last part of the URL - https://app.youneedabudget.com/budget_id/accounts/account_id)
+Next you need to [get your YNAB account ID](https://github.com/scottrobertson/fintech-to-ynab/wiki/Getting-Your-YNAB-Account-ID)
+
 
 Once you have that, run the following to import your data:
 
