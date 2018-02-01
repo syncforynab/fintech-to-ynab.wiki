@@ -1,7 +1,7 @@
 To import your Starling bank history, you will need a Starling personal access token, and your YNAB account id.
 
 - You can get your Starling access token [here](https://developer.starlingbank.com)
-- You can get your YNAB account by selecting your Starling account in YNAB, and grabbing it from the URL (it's the last part of the URL - https://app.youneedabudget.com/budget_id/accounts/account_id)
+- [Get your YNAB account ID](https://github.com/scottrobertson/fintech-to-ynab/wiki/Getting-Your-YNAB-Account-ID)
 
 To import your Starling history, just run the following:
 
