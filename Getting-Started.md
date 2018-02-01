@@ -1,6 +1,24 @@
-fintech-to-ynab is a web app, which needs to be hosted somewhere with internet access (so that Monzo or Starling can send requests to it). Below are some instructions on how to get started with it.
+Fintech to YNAB is a web app, which needs to be hosted somewhere with internet access (if you wish to use Monzo webhooks). Below are some instructions on how to get started with it.
 
 # Deploy the App
+
+### Local
+
+If you just want to use imports and not webhooks from Monzo, then you can just run this locally. You will need Ruby installed, but once you have that all you need to do is:
+
+```
+git clone git@github.com:scottrobertson/fintech-to-ynab.git
+cd fintech-to-ynab
+bundle
+```
+
+Setup an `.env` file with the Environment Variables below. And then run the following:
+
+```
+rails c
+```
+
+And that is you into the console. From here you can run all the import scripts. Check the README for those instructions.
 
 ### Heroku
 
