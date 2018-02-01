@@ -32,17 +32,7 @@ The easiest way to install Fintech to YNAB is by using Heroku.
 
 # Connect your Bank
 
-### Monzo
-
-To get Monzo working with this app, you need to set up webhooks. To do that, follow the instructions below
-
-1) Login to https://developers.monzo.com with your Monzo account.
-2) Click "Register webhook" on the left
-3) Paste the Heroku URL from above into the "URL" value of the Request Body, followed by /monzo. For example: "https://scott-monzo-to-ynab.herokuapps.com/monzo
-
-### Starling
-
-We are waiting for Starling to support Personal Webhooks. Once that is done, things should be ready to roll! You can follow the progress [here](https://github.com/scottrobertson/fintech-to-ynab/issues/23).
+Please check the README.md for instructions on how to import your bank's transactions.
 
 # Environment Variables
 
