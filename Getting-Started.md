@@ -28,7 +28,7 @@ The easiest way to install Fintech to YNAB is by using Heroku.
 
 # Connect your Bank
 
-Please check the [README.md](README.md) for instructions on how to import your bank's transactions.
+Please check the [README.md](https://github.com/scottrobertson/fintech-to-ynab/blob/master/README.md) for instructions on how to import your bank's transactions.
 
 # Environment Variables
 
