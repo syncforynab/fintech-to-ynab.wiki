@@ -1,8 +1,8 @@
 You can import CSV's into YNAB using the following format:
 
 ```
-date, amount, description
-2018-01-01, 100.45, Tesco
+date,amount,description
+2018-01-01,100.45,Tesco
 ```
 
 In this example, you have spent £100.45 at Tesco on the 1st January 2018.
