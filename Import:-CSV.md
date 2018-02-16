@@ -1,6 +1,6 @@
 You can import CSV's into YNAB using the following format:
 
-```
+```csv
 date,amount,description
 2018-01-01,100.45,Tesco
 ```
@@ -11,7 +11,7 @@ Next you need to [get your YNAB account ID](https://github.com/scottrobertson/fi
 
 After you have this, you can import your CSV:
 
-```
+```ruby
 Import::Csv.new('/path/to/csv', ynab_account_id).import
 ```
 
