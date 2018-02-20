@@ -6,7 +6,7 @@ fintech-to-ynab is a web app, which needs to be hosted somewhere with internet a
 
 The easiest way to install Fintech to YNAB is by using Heroku.
 
-1) Click this link to launch the app on [Heroku](https://heroku.com/deploy?template=https://github.com/scottrobertson/fintech-to-ynab)
+1) Click this link to launch the app on [Heroku](https://heroku.com/deploy?template=https://github.com/scottrobertson/fintech-to-ynab/tree/v1)
 2) Give the app a name. For example: "scott-fintech-to-ynab"
 3) Setup the Environment Variables when prompted, including your YNAB account details
 4) Once it's finished booting, go to Settings, and then Domains and certificates
