@@ -2,10 +2,11 @@ You can import CSV's into YNAB using the following format:
 
 ```csv
 date,amount,description
-2018-01-01,100.45,Tesco
+2018-01-01,-100.45,Tesco
+2018-01-02,1.20,Amazon
 ```
 
-In this example, you have spent £100.45 at Tesco on the 1st January 2018.
+In this example, you have spent £100.45 at Tesco on the 1st January 2018, and received an inflow of £1.20 from Amazon on the 1nd January 2018.
 
 Next you need to [get your YNAB account ID](https://github.com/scottrobertson/fintech-to-ynab/wiki/YNAB-Account-ID)
 
