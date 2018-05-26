@@ -1,6 +1,13 @@
 # Webhooks
 
-We are waiting for Starling to support Personal Webhooks. Once that is done, things should be ready to roll! You can follow the progress [here](https://github.com/scottrobertson/fintech-to-ynab/issues/23).
+To get Starling webhooks working with this app, you need to set up a personal webhook in the Developer Console. To do that:
+
+1) Login to https://developer.starlingbank.com with your starling account
+2) Click "Personal Access" 
+3) Click "Create Webhook" and select the types you wish to track.
+4) Give it any name
+5) Paste the URL of your app from above into the "Payload URL" field, followed by /starling. For example: "https://scott-monzo-to-ynab.herokuapps.com/starling
+6) Setup the `YNAB_STARLING_ACCOUNT_ID` access token if you have more than one YNAB account.
 
 # Imports
 
