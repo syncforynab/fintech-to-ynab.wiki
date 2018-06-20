@@ -1,6 +1,6 @@
 # YNAB Access Token
 
-First of all, you need will to acquire a [YNAB Personal Access Token](https://api.youneedabudget.com/#authentication-overview). You will need this later on to add to the environment variables.
+First of all, you need will to acquire a [YNAB Personal Access Token](https://api.youneedabudget.com/#authentication-overview). You will need this later when setting up Fintech to YNAB.
 
 # Setup Fintech to YNAB
 
