@@ -1,26 +1,19 @@
-Fintech to YNAB is a web app, which needs to be hosted somewhere with internet access (if you wish to use Monzo webhooks). Below are some instructions on how to get started with it.
+There are 2 ways to run Fintech to YNAB, with webhooks and without webhooks. If you wish to use webhooks, then YNAB needs to be hosted on the internet on something like Heroku.
 
-### Local
+### Without Webhooks
 
-If you just want to use imports and not webhooks from Monzo, then you can just run this locally. You will need Ruby installed, but once you have that all you need to do is:
+If you just want to use imports and not webhooks from Monzo, then you can just run this locally. You will need [Ruby installed](https://www.ruby-lang.org/en/documentation/installation/), and be able to use [Git](https://help.github.com/articles/cloning-a-repository/)
 
-```
-git clone git@github.com:scottrobertson/fintech-to-ynab.git
-cd fintech-to-ynab
-bundle
-```
+- Clone the Git repo (`git@github.com:scottrobertson/fintech-to-ynab.git`) 
+- In that directly, run `bundle install` to install all the dependencies
+- Rename `.env.example` to `.env`, and setup all the values you need from below.
+- Once you have done that, enter the Rails Console but running `rails c`
 
-Setup an `.env` file with the Environment Variables below. And then run the following:
+Once you are into the console, you can run all the import scripts need need. Check the README for those instructions (there are instructions for each bank).
 
-```
-rails c
-```
+### With Webhooks
 
-And that is you into the console. From here you can run all the import scripts. Check the README for those instructions.
-
-### Heroku
-
-The easiest way to install Fintech to YNAB is by using Heroku.
+The easiest way to install Fintech to YNAB with Webhooks is by using Heroku.
 
 1) Click this link to launch the app on [Heroku](https://heroku.com/deploy?template=https://github.com/scottrobertson/fintech-to-ynab)
 2) Give the app a name. For example: "scott-fintech-to-ynab"
@@ -37,6 +30,6 @@ Please check the [README.md](https://github.com/scottrobertson/fintech-to-ynab/b
 - YNAB_BUDGET_ID: Optional: Default budget ID. If not provided, we will use the first account.
 - YNAB_ACCOUNT_ID: Optional: Default account ID. If not provided, we will use the first account.
 
-# URL Secret
+# URL Secret (Optional)
 
 This is used to verify that the webhook is coming from your bank. To use it, please set the URL_SECRET environment variable to a random string, and then append `?secret=THAT_STRING` to the webhook URL when adding it to your bank.
