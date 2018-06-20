@@ -1,10 +1,10 @@
-There are 2 ways to run Fintech to YNAB, with webhooks and without webhooks. If you wish to use webhooks, then YNAB needs to be hosted on the internet on something like Heroku.
-
 # YNAB Access Token
 
 First of all, you need will to acquire a [YNAB Personal Access Token](https://api.youneedabudget.com/#authentication-overview). You will need this later on to add to the environment variables.
 
 # Setup Fintech to YNAB
+
+There are 2 ways to run Fintech to YNAB, with webhooks and without webhooks. If you wish to use webhooks, then YNAB needs to be hosted on the internet on something like Heroku.
 
 ### Without Webhooks
 
