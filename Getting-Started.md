@@ -27,10 +27,10 @@ The easiest way to install Fintech to YNAB with Webhooks is by using Heroku.
 
 #### Environment Variables
 
-- URL_SECRET: This is a secret used for the webhooks endpoint. See [here](#url-secret) for details.
-- YNAB_ACCESS_TOKEN: Your YNAB access token (Get it [here](https://api.youneedabudget.com/#authentication))
-- YNAB_BUDGET_ID: Optional: Default budget ID. If not provided, we will use the first account.
-- YNAB_ACCOUNT_ID: Optional: Default account ID. If not provided, we will use the first account.
+- `URL_SECRET`: This is a secret used for the webhooks endpoint. See [here](#url-secret) for details.
+- `YNAB_ACCESS_TOKEN`: Your YNAB access token (Get it [here](https://api.youneedabudget.com/#authentication))
+- `YNAB_BUDGET_ID`: Optional: Default budget ID. If not provided, we will use the first account.
+- `YNAB_ACCOUNT_ID`: Optional: Default account ID. If not provided, we will use the first account.
 
 #### URL Secret (Optional)
 
