@@ -27,10 +27,15 @@ The easiest way to install Fintech to YNAB with Webhooks is by using Heroku.
 
 #### Environment Variables
 
-- `URL_SECRET`: This is a secret used for the webhooks endpoint. See [here](#url-secret) for details.
-- `YNAB_ACCESS_TOKEN`: Your YNAB access token (Get it [here](https://api.youneedabudget.com/#authentication))
-- `YNAB_BUDGET_ID`: Optional: Default budget ID. If not provided, we will use the first account.
-- `YNAB_ACCOUNT_ID`: Optional: Default account ID. If not provided, we will use the first account.
+| Variable                   | Description                                                                                                                                                  | Required |
+|----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|----------|
+| YNAB_ACCESS_TOKEN          | Your YNAB access token (Get it [here](https://api.youneedabudget.com/#authentication))                                                                       | Yes      |
+| YNAB_BUDGET_ID             | Which YNAB budget to use. By default, it will use the first one.                                                                                             | No       |
+| YNAB_ACCOUNT_ID            | Which YNAB account to use. By default, it will use the first one. (Get it [here](https://github.com/fintech-to-ynab/fintech-to-ynab/wiki/YNAB-Account-ID))   | No       |
+| URL_SECRET                 | This is used to secure your webhook endpoints. More info [here](https://github.com/fintech-to-ynab/fintech-to-ynab/wiki/Getting-Started#url-secret-optional) | No       |
+| SKIP_FOREIGN_CURRENCY_FLAG | We set a flag on foreign transactions. Setting this to true will disable that                                                                                | No       |
+| SKIP_EMOJI                 | When using Monzo, we append the emoji they supply to the description. Setting this to true will disable that.                                                | No       |
+| SKIP_TAGS                  | When using Monzo, we append the hashtags they supply to the description. Setting this to true will disable that.                                             | No       |
 
 #### URL Secret (Optional)
 
