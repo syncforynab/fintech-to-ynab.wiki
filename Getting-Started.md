@@ -34,7 +34,7 @@ The easiest way to install Fintech to YNAB with Webhooks is by using Heroku.
 
 #### URL Secret (Optional)
 
-This is used to verify that the webhook is coming from your bank. To use it, please set the URL_SECRET environment variable to a random string, and then append `?secret=THAT_STRING` to the webhook URL when adding it to your bank.
+This is used to verify that the webhook is coming from your bank. To use it, please set the `URL_SECRET` environment variable to a random string, and then append `?secret=THAT_STRING` to the webhook URL when adding it to your bank.
 
 # Connect your Bank
 
