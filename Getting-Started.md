@@ -6,7 +6,7 @@ First of all, you need will to acquire a [YNAB Personal Access Token](https://ap
 
 There are 2 ways to run Fintech to YNAB, with webhooks and without webhooks. If you wish to use webhooks, then YNAB needs to be hosted on the internet on something like Heroku.
 
-### Without Webhooks
+## Without Webhooks
 
 If you just want to use imports and not webhooks from Monzo, then you can just run this locally. You will need [Ruby installed](https://www.ruby-lang.org/en/documentation/installation/), and be able to use [Git](https://help.github.com/articles/cloning-a-repository/)
 
@@ -17,7 +17,7 @@ If you just want to use imports and not webhooks from Monzo, then you can just r
 
 Once you are into the console, you can run all the import scripts need need. Check the README for those instructions (there are instructions for each bank).
 
-### With Webhooks
+## With Webhooks
 
 The easiest way to install Fintech to YNAB with Webhooks is by using Heroku.
 
