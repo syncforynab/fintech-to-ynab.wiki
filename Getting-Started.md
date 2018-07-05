@@ -25,17 +25,17 @@ The easiest way to install Fintech to YNAB with Webhooks is by using Heroku.
 2) Give the app a name. For example: "scott-fintech-to-ynab"
 3) Setup the Environment Variables when prompted
 
-# Connect your Bank
-
-Please check the [README.md](https://github.com/scottrobertson/fintech-to-ynab/blob/master/README.md#imports) for instructions on how to import your bank's transactions.
-
-# Environment Variables
+#### Environment Variables
 
 - URL_SECRET: This is a secret used for the webhooks endpoint. See [here](#url-secret) for details.
 - YNAB_ACCESS_TOKEN: Your YNAB access token (Get it [here](https://api.youneedabudget.com/#authentication))
 - YNAB_BUDGET_ID: Optional: Default budget ID. If not provided, we will use the first account.
 - YNAB_ACCOUNT_ID: Optional: Default account ID. If not provided, we will use the first account.
 
-# URL Secret (Optional)
+#### URL Secret (Optional)
 
 This is used to verify that the webhook is coming from your bank. To use it, please set the URL_SECRET environment variable to a random string, and then append `?secret=THAT_STRING` to the webhook URL when adding it to your bank.
+
+# Connect your Bank
+
+Please check the [README.md](https://github.com/scottrobertson/fintech-to-ynab/blob/master/README.md#imports) for instructions on how to import your bank's transactions.
