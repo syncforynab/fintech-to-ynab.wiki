@@ -1,1 +1,1 @@
-Welcome to the Fintech To YNAB wiki!
+Welcome to Fintech To YNAB, [Get Started](https://github.com/fintech-to-ynab/fintech-to-ynab/wiki/Getting-Started).
