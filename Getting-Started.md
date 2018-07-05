@@ -4,7 +4,7 @@ First of all, you need will to acquire a [YNAB Personal Access Token](https://ap
 
 # Setup Fintech to YNAB
 
-There are 2 ways to run Fintech to YNAB, with webhooks and without webhooks. If you wish to use webhooks, then YNAB needs to be hosted on the internet on something like Heroku.
+There are 2 ways to run Fintech to YNAB, with webhooks and without webhooks. If you wish to use webhooks, then YNAB needs to be hosted on the internet on something like Heroku. Using webhooks allows us to push transactions to YNAB as soon as they happen. Without webhooks, you will need to run the import script to get your transactions into YNAB.
 
 ## Without Webhooks
 
