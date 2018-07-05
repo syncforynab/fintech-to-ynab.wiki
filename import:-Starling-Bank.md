@@ -9,6 +9,8 @@ To get Starling webhooks working with this app, you need to set up a personal we
 5) Paste the URL of your app from above into the "Payload URL" field, followed by /starling. For example: "https://scott-monzo-to-ynab.herokuapps.com/starling
 6) Setup the `YNAB_STARLING_ACCOUNT_ID` access token if you have more than one YNAB account.
 
+*If you have setup a [URL Secret](https://github.com/fintech-to-ynab/fintech-to-ynab/wiki/Getting-Started#url-secret-optional), please remember to include it step 5.* 
+
 # Imports
 
 ## Direct
