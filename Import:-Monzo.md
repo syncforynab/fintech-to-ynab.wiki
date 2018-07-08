@@ -5,6 +5,7 @@ To get Monzo webhooks working with this app, you need to set up a webhook in the
 1) Login to https://developers.monzo.com with your Monzo account.
 2) Click "Register webhook" on the left
 3) Paste the URL of your app from above into the "URL" value of the Request Body, followed by /monzo. For example: "https://scott-monzo-to-ynab.herokuapps.com/monzo
+4) Setup the `YNAB_MONZO_ACCOUNT_ID` environment variable to your [account id](https://github.com/fintech-to-ynab/fintech-to-ynab/wiki/YNAB-Account-ID)
 
 *If you have setup a [URL Secret](https://github.com/fintech-to-ynab/fintech-to-ynab/wiki/Getting-Started#url-secret-optional), please remember to include it step 3.* 
 
