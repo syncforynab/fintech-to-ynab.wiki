@@ -25,6 +25,12 @@ The easiest way to install Fintech to YNAB with Webhooks is by using Heroku.
 2) Give the app a name. For example: "scott-fintech-to-ynab"
 3) Setup the Environment Variables when prompted
 
+To run enter the console on Heroku (to run historical imports etc), you can run the following after installing the Heroku CLI tool:
+
+```
+heroku run -a APP_NAME rails c
+```
+
 #### Environment Variables
 
 | Variable                   | Description                                                                                                                                                  | Required |
