@@ -13,14 +13,15 @@ To get Monzo webhooks working with this app, you need to set up a webhook in the
 
 To import your Monzo bank history, you will need a Monzo personal access token, Monzo account ID and your YNAB account id.
 
-- You can get your Monzo access token [here](https://developers.monzo.com)
-- Once you have logged into the developer dashboard above, click on the "List Accounts" endpoint, and get the account_id from there. 
+- Get your [Monzo Token](https://developers.monzo.com)
+- Get your Monzo Account ID from the "List Accounts" tab
 
 **Note:** If you had an old Prepaid Monzo account, make sure you get the account_id from your `uk_retail` account, not the prepaid one
-- [Get your YNAB account ID](https://github.com/scottrobertson/fintech-to-ynab/wiki/YNAB-Account-ID)
+
+- [Get your YNAB Account ID](https://github.com/scottrobertson/fintech-to-ynab/wiki/YNAB-Account-ID)
 
 To import your Monzo history, just run the following:
 
-```ruby
-Import::Monzo.new(monzo_access_token, monzo_account_id, ynab_account_id).import
+```bash
+./bin/import monzo --token [Monzo Token] --monzo_account_id [Monzo Account ID] --ynab_account_id [YNAB Account ID]
 ```
