@@ -17,19 +17,21 @@ To get Starling webhooks working with this app, you need to set up a personal we
 
 To import your Starling bank history, you will need a Starling personal access token, and your YNAB account id.
 
-- You can get your Starling access token [here](https://developer.starlingbank.com)
-- [Get your YNAB account ID](https://github.com/scottrobertson/fintech-to-ynab/wiki/YNAB-Account-ID)
+- Get your [Starlin Token](https://developer.starlingbank.com)
+- Get your [YNAB Account ID](https://github.com/scottrobertson/fintech-to-ynab/wiki/YNAB-Account-ID)
 
 To import your Starling history, just run the following:
 
-```
-Import::Starling.new(starling_access_token, ynab_account_id).import
+```bash
+./bin/import starling --token [Starling Token] --ynab_account_id [YNAB Account ID]
 ```
 
 ## CSV
 
 You can also export the Starling Bank CSV from within the app, and import that. This saves you from generating access tokens etc:
 
-```
-Import::Csv::StarlingBank.new(path_to_csv, ynab_account_id).import
+- Get your [YNAB Account ID](https://github.com/scottrobertson/fintech-to-ynab/wiki/YNAB-Account-ID)
+
+```bash
+./bin/import csv --format starling --path /path/to/csv --ynab_account_id [YNAB Account ID]
 ```
