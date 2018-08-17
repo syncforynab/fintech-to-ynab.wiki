@@ -12,7 +12,7 @@ First of all, get your [YNAB Account ID](https://github.com/scottrobertson/finte
 
 After you have this, you can import your CSV:
 
-```ruby
+```bash
 ./bin/import csv --format default --path /path/to/csv --ynab_account_id [YNAB Account ID]
 ```
 
