@@ -8,13 +8,10 @@ date,amount,description
 
 In this example, you have spent £100.45 at Tesco on the 1st January 2018, and received an inflow of £1.20 from Amazon on the 1nd January 2018.
 
-Next you need to [get your YNAB account ID](https://github.com/scottrobertson/fintech-to-ynab/wiki/YNAB-Account-ID)
-
 After you have this, you can import your CSV:
 
 ```ruby
-Import::Csv.new('/path/to/csv', ynab_account_id).import
+./bin/import csv --format default --path /path/to/csv --ynab_account_id [ACCOUNT ID](https://github.com/scottrobertson/fintech-to-ynab/wiki/YNAB-Account-ID)
 ```
 
-We create a unique `import_id` for each transaction that consists of: `Fintech-To-YNAB:[amount]:[date]:[occurance]'`. The `occurance` is the number of times this combination happened on a given day. This is allows you to trigger imports for CSV's as many times as you like without having to deal with duplicates.
-
+We create a unique `import_id` for each transaction that consists of: `Fintech-To-YNAB:[amount]:[date]:[occurrence]'`. The `occurrence` is the number of times this combination happened on a given day. This is allows you to trigger imports for CSV's as many times as you like without having to deal with duplicates.
