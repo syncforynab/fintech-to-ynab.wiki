@@ -4,7 +4,11 @@ First of all, you need will to acquire a [YNAB Personal Access Token](https://ap
 
 # Setup Fintech to YNAB
 
-There are 2 ways to run Fintech to YNAB, with webhooks and without webhooks. If you wish to use webhooks, then YNAB needs to be hosted on the internet on something like Heroku. Using webhooks allows us to push transactions to YNAB as soon as they happen. Without webhooks, you will need to run the import script to get your transactions into YNAB.
+There are 2 ways to run Fintech to YNAB, with webhooks and without webhooks. 
+
+Webhooks are used by Monzo and Starling to send transactions in real time to Fintech to YNAB. To run this, it needs to be hosted somewhere like Heroku so that Monzo and Starling can reach it.
+
+If you do not want real time transactions, or you don't use Monzo or Starling, you can just run the app locally, and push your transactions into YNAB when you feel like it by running some commands.
 
 ## Without Webhooks
 
@@ -19,9 +23,11 @@ Once you are into the console, you can run all the import scripts need need. Che
 
 ## With Webhooks
 
-#### Deploy to Heroku
+The easiest way to install Fintech to YNAB with Webhooks is by using Heroku. However, as this is just a basic Ruby on Rails app, you have a lot of options on how to host it. 
 
-The easiest way to install Fintech to YNAB with Webhooks is by using Heroku.
+### Heroku
+
+#### Deploy to Heroku
 
 1) Click this link to launch the app on [Heroku](https://heroku.com/deploy?template=https://github.com/scottrobertson/fintech-to-ynab)
 2) Give the app a name. For example: "scott-fintech-to-ynab"
@@ -57,6 +63,10 @@ This will now tell Heroku to deploy the code from your personal copy of Fintech 
 Once you have updated your fork, Heroku will automatically deploy those changes if you enabled that option. If you did not, just head back over to Heroku and click Deploy. 
 
 You will need to update the fork and Heroku every time you want to deploy the latest version.
+
+### Docker
+
+We build a [Docker image](https://hub.docker.com/r/fintechtoynab/fintech-to-ynab/) with every push to master, so feel free to use that if you want to host this anywhere yourself. This works on systems like Kubernetes just fine (it's how i run it).
 
 #### Environment Variables
 
