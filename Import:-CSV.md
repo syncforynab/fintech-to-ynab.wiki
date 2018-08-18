@@ -8,7 +8,7 @@ date,amount,description
 
 In this example, you have spent £100.45 at Tesco on the 1st January 2018, and received an inflow of £1.20 from Amazon on the 1nd January 2018.
 
-First of all, get your [YNAB Account ID](https://github.com/scottrobertson/fintech-to-ynab/wiki/YNAB-Account-ID)
+First of all, get your [YNAB Account ID](https://github.com/fintech-to-ynab/fintech-to-ynab/wiki/YNAB-Account-ID)
 
 After you have this, you can import your CSV:
 
