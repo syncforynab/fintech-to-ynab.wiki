@@ -19,6 +19,8 @@ Once you are into the console, you can run all the import scripts need need. Che
 
 ## With Webhooks
 
+#### Deploy to Heroku
+
 The easiest way to install Fintech to YNAB with Webhooks is by using Heroku.
 
 1) Click this link to launch the app on [Heroku](https://heroku.com/deploy?template=https://github.com/scottrobertson/fintech-to-ynab)
@@ -30,6 +32,8 @@ To run enter the console on Heroku (to run historical imports etc), you can run 
 ```
 heroku run -a APP_NAME rails c
 ```
+
+*Note:* This will not update automatically, please follow the steps below to setup updates.
 
 #### Updates on Heroku
 
