@@ -28,7 +28,7 @@ To import your Starling history, just run the following:
 
 ## CSV
 
-You can also export the Starling Bank CSV from within the app, and import that. This saves you from generating access tokens etc:
+You can also export the Starling Bank CSV from within the app, and import that. This can be used for accounts that are not accessible via the API yet, such as Business Accounts.
 
 - Get your [YNAB Account ID](https://github.com/scottrobertson/fintech-to-ynab/wiki/YNAB-Account-ID)
 
