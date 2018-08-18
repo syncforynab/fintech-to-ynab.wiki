@@ -40,13 +40,13 @@ heroku run -a APP_NAME rails c
 When we push updates, they are not automatically deployed to your Heroku app. Heroku makes this process a little bit difficult, and it involves using a few extra steps.
 
 - First of all, you need to "fork" this repository. To do so, click the "Fork" button at the top of this page. This essentially creates a copy of the Fintech to YNAB codebase in your Github account.
-- From there, go to your Heroku app in the Heroku dashboard, and click "Deploy"
+- From there, go to your Heroku app in the Heroku dashboard, and click the "Deploy" tab
 - Under "Deployment method" select "Github"
-- Now in the "Connect to GitHub" section, type "fintech-to-ynab" in the "repo-name" text field
-- Click search, and then "Connect" next to the repository it found (this is the fork from above)
+- Now in the "Connect to GitHub" section, type "fintech-to-ynab" in the "repo-name" text field and hit search
+- Then click "Connect" next to the repository it found (this is the fork we created earlier)
 - If you wish, you can "Enable Automatic Deployments", which will remove some steps later on
 
-This will now tell Heroku to deploy the code from your fork of this repository. However, your fork will not automatically pull in changes from the main/upstream repository. For this to happen, you need to update the fork. To do this, you can either follow Github's [help guide](https://help.github.com/articles/syncing-a-fork/), or:
+This will now tell Heroku to deploy the code from your personal copy of Fintech to YNAB. However, your fork on Github will not automatically keep in sync with changes from our main repository. For this to happen, you need to update the fork. To do this, you can either follow Github's CLI [help guide](https://help.github.com/articles/syncing-a-fork/), or:
 
 - Go to https://upriver.github.io/
 - Login with Github
@@ -54,7 +54,9 @@ This will now tell Heroku to deploy the code from your fork of this repository. 
 - Ensure that the "fintech-to-ynab/fintech-to-ynab" repo is selected in the "from" box
 - Click "pull"
 
-Once you have updated your fork, Heroku will automatically deploy those changes if you enabled that option. If you did not, just head back over to Heroku and click Deploy.
+Once you have updated your fork, Heroku will automatically deploy those changes if you enabled that option. If you did not, just head back over to Heroku and click Deploy. 
+
+You will need to update the fork and Heroku every time you want to deploy the latest version.
 
 #### Environment Variables
 
