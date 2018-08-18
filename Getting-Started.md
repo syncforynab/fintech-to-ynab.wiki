@@ -68,7 +68,7 @@ You will need to update the fork and Heroku every time you want to deploy the la
 
 We build a [Docker image](https://hub.docker.com/r/fintechtoynab/fintech-to-ynab/) with every push to master, so feel free to use that if you want to host this anywhere yourself. This works on systems like Kubernetes just fine (it's how i run it).
 
-#### Environment Variables
+### Environment Variables
 
 | Variable                   | Description                                                                                                                                                  | Required |
 |----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|----------|
@@ -79,7 +79,7 @@ We build a [Docker image](https://hub.docker.com/r/fintechtoynab/fintech-to-ynab
 | SKIP_EMOJI                 | When using Monzo, we append the emoji they supply to the description. Setting this to true will disable that.                                                | No       |
 | SKIP_TAGS                  | When using Monzo, we append the hashtags they supply to the description. Setting this to true will disable that.                                             | No       |
 
-#### URL Secret (Optional)
+### URL Secret (Optional)
 
 This is used to verify that the webhook is coming from your bank. To use it, please set the `URL_SECRET` environment variable to a random string, and then append `?secret=THAT_STRING` to the webhook URL when adding it to your bank.
 
