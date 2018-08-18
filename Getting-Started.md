@@ -70,14 +70,15 @@ We build a [Docker image](https://hub.docker.com/r/fintechtoynab/fintech-to-ynab
 
 ### Environment Variables
 
-| Variable                   | Description                                                                                                                                                  | Required |
+| Variable | Description | Required |
 |----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|----------|
-| YNAB_ACCESS_TOKEN          | Your YNAB access token (Get it [here](https://api.youneedabudget.com/#authentication))                                                                       | Yes      |
-| YNAB_BUDGET_ID             | Which YNAB budget to use. By default, it will use the first one.                                                                                             | No       |
-| URL_SECRET                 | This is used to secure your webhook endpoints. More info [here](https://github.com/fintech-to-ynab/fintech-to-ynab/wiki/Getting-Started#url-secret-optional) | No       |
-| SKIP_FOREIGN_CURRENCY_FLAG | We set a flag on foreign transactions. Setting this to true will disable that                                                                                | No       |
-| SKIP_EMOJI                 | When using Monzo, we append the emoji they supply to the description. Setting this to true will disable that.                                                | No       |
-| SKIP_TAGS                  | When using Monzo, we append the hashtags they supply to the description. Setting this to true will disable that.                                             | No       |
+| YNAB_ACCESS_TOKEN | Your YNAB access token (Get it [here](https://api.youneedabudget.com/#authentication)) | Yes |
+| YNAB_BUDGET_ID | Which YNAB budget to use. By default, it will use the first one. | No |
+| URL_SECRET | This is used to secure your webhook endpoints. More info [here](https://github.com/fintech-to-ynab/fintech-to-ynab/wiki/Getting-Started#url-secret-optional) | No |
+| SKIP_FOREIGN_CURRENCY_FLAG | We set a flag on foreign transactions. Setting this to true will disable that | No |
+| SKIP_EMOJI | When using Monzo, we append the emoji they supply to the description. Setting this to true will disable that. | No |
+| SKIP_TAGS | When using Monzo, we append the hashtags they supply to the description. Setting this to true will disable that. | No |
+| PUSHBULLET_API_KEY | Push category balance notifications to Pushbullet | No |                                          | No       |
 
 ### URL Secret (Optional)
 
