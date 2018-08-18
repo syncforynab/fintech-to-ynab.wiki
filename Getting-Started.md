@@ -31,6 +31,27 @@ To run enter the console on Heroku (to run historical imports etc), you can run 
 heroku run -a APP_NAME rails c
 ```
 
+#### Updates on Heroku
+
+When we push updates, they are not automatically deployed to your Heroku app. Heroku makes this process a little bit difficult, and it involves using a few extra steps.
+
+- First of all, you need to "fork" this repository. To do so, click the "Fork" button at the top of this page
+- From there, go to your Heroku app in the Heroku dashboard, and click "Deploy"
+- Under "Deployment method" select "Github"
+- Now in the "Connect to GitHub" section, type "fintech-to-ynab" in the "repo-name" text field
+- Click search, and then "Connect" next to the repository it found (this is the fork from above)
+- If you wish, you can "Enable Automatic Deployments", which will remove some steps later on
+
+This will now tell Heroku to deploy the code from your fork of this repository. However, your fork will not automatically pull in changes from the main/upstream repository. For this to happen, you need to update the fork. To do this, you can either follow Github's [help guide](https://help.github.com/articles/syncing-a-fork/), or:
+
+- Go to https://upriver.github.io/
+- Login with Github
+- Select your fork in the "into" box
+- Ensure that the "fintech-to-ynab/fintech-to-ynab" repo is selected in the "from" box
+- Click "pull"
+
+Once you have updated your fork, Heroku will automatically deploy those changes if you enabled that option. If you did not, just head back over to Heroku and click Deploy.
+
 #### Environment Variables
 
 | Variable                   | Description                                                                                                                                                  | Required |
