@@ -6,7 +6,7 @@ To get Starling webhooks working with this app, you need to set up a personal we
 2) Click "Personal Access" 
 3) Click "Create Webhook" and select the types you wish to track.
 4) Give it any name
-5) Paste the URL of your app from above into the "Payload URL" field, followed by /starling. For example: "https://scott-monzo-to-ynab.herokuapps.com/starling
+5) Paste the URL of your app (see Getting Started for how to set it up) into the "Payload URL" field, followed by /starling. For example: "https://scott-monzo-to-ynab.herokuapps.com/starling
 6) Setup the `YNAB_STARLING_ACCOUNT_ID` environment variable to your [account id](https://github.com/fintech-to-ynab/fintech-to-ynab/wiki/YNAB-Account-ID)
 
 *If you have setup a [URL Secret](https://github.com/fintech-to-ynab/fintech-to-ynab/wiki/Getting-Started#url-secret-optional), please remember to include it step 5.* 
