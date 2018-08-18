@@ -39,7 +39,7 @@ heroku run -a APP_NAME rails c
 
 When we push updates, they are not automatically deployed to your Heroku app. Heroku makes this process a little bit difficult, and it involves using a few extra steps.
 
-- First of all, you need to "fork" this repository. To do so, click the "Fork" button at the top of this page
+- First of all, you need to "fork" this repository. To do so, click the "Fork" button at the top of this page. This essentially creates a copy of the Fintech to YNAB codebase in your Github account.
 - From there, go to your Heroku app in the Heroku dashboard, and click "Deploy"
 - Under "Deployment method" select "Github"
 - Now in the "Connect to GitHub" section, type "fintech-to-ynab" in the "repo-name" text field
