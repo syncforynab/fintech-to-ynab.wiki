@@ -2,7 +2,7 @@
 
 To get Monzo webhooks working with this app, you need to set up a webhook in the Developer Console. To do that:
 
-1) First, you need to decide which YNAB account Fintech to YNAB should send these transactions to. You can either set the `YNAB_MONZO_ACCOUNT_ID` environment variable to your YNAB Account ID, or you can pass the `ynab_account_id` parameter into the webhook URL below.
+1) First, you need to decide which YNAB account Fintech to YNAB should send these transactions to. You can either set the `YNAB_MONZO_ACCOUNT_ID` environment variable to your [YNAB Account ID](https://github.com/fintech-to-ynab/fintech-to-ynab/wiki/YNAB-Account-ID), or you can pass the `ynab_account_id` parameter into the webhook URL below.
 2) Login to https://developers.monzo.com with your Monzo account.
 3) Click "Register webhook" on the left
 4) Paste the URL of your app from above into the "URL" value of the Request Body, followed by /monzo. For example: "https://scott-monzo-to-ynab.herokuapps.com/monzo. 
