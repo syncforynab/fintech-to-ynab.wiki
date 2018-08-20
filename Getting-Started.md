@@ -14,7 +14,7 @@ If you do not want real time transactions, or you don't use Monzo or Starling, y
 
 If you just want to use imports and not webhooks from Monzo, then you can just run this locally. You will need [Ruby installed](https://www.ruby-lang.org/en/documentation/installation/), and be able to use [Git](https://help.github.com/articles/cloning-a-repository/)
 
-- Clone the Git repo (`git@github.com:scottrobertson/fintech-to-ynab.git`) 
+- Clone the Git repo (`git@github.com:fintech-to-ynab/fintech-to-ynab.git`) 
 - In that directly, run `bundle install` to install all the dependencies
 - Rename `.env.example` to `.env`, and setup all the values you need from below.
 - Once you have done that, enter the Rails Console but running `rails c`
