@@ -17,9 +17,8 @@ If you just want to use imports and not webhooks from Monzo, then you can just r
 - Clone the Git repo (`git@github.com:fintech-to-ynab/fintech-to-ynab.git`) 
 - In that directly, run `bundle install` to install all the dependencies
 - Rename `.env.example` to `.env`, and setup all the values you need from below.
-- Once you have done that, enter the Rails Console but running `rails c`
 
-Once you are into the console, you can run all the import scripts need need. Check the README for those instructions (there are instructions for each bank).
+Once you are done, you can run all the import scripts need need. Check the README for those instructions (there are instructions for each bank).
 
 ## With Webhooks
 
