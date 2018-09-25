@@ -16,4 +16,11 @@ After you have this, you can import your CSV:
 ./bin/import csv --format default --path /path/to/csv --ynab_account_id [YNAB Account ID]
 ```
 
+The `format` can be one of the following:
+
+- default
+- mbna
+- starling
+- amex
+
 We create a unique `import_id` for each transaction that consists of: `Fintech-To-YNAB:[amount]:[date]:[occurrence]'`. The `occurrence` is the number of times this combination happened on a given day. This is allows you to trigger imports for CSV's as many times as you like without having to deal with duplicates.
