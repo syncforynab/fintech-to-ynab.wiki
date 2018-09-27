@@ -4,6 +4,8 @@ With this importer, you can import your Revolut Business transactions into YNAB.
 
 - Get your [YNAB Account ID](https://github.com/fintech-to-ynab/fintech-to-ynab/wiki/YNAB-Account-ID) for your Revolut account
 
+- Get your [Revolut Business API Key](https://business.revolut.com/settings/api) for your Revolut account
+
 Once you have that, run the following to import your data. 
 
 ```bash
