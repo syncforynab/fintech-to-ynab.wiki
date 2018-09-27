@@ -1,3 +1,5 @@
+**Note: Business and Joint accounts are not supported yet. Once Starling have an API available, we will support it**
+
 # Webhooks
 
 To get Starling webhooks working with this app, you need to set up a personal webhook in the Developer Console. To do that:
