@@ -1,3 +1,5 @@
+Our Monzo integration offers 2 options. Webhooks and Historical Imports. With Webhooks, you need to host the app somewhere like Heroku, and Monzo will send your transactions to it. With Historical Imports, you can just run it locally, allowing you to import your transactions whenever you want via the CLI tool.
+
 # Webhooks
 
 To get Monzo webhooks working with this app, you need to set up a webhook in the Developer Console. To do that:
