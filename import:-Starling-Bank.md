@@ -1,5 +1,7 @@
 **Note: Business and Joint accounts are not supported yet. Once Starling have an API available, we will support it**
 
+Before you do anything, please read the [Getting Started](https://github.com/fintech-to-ynab/fintech-to-ynab/wiki/Getting-Started) guide.
+
 # Webhooks
 
 To get Starling webhooks working with this app, you need to set up a personal webhook in the Developer Console. To do that:
