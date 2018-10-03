@@ -1,3 +1,5 @@
+Before you do anything, please read the [Getting Started](https://github.com/fintech-to-ynab/fintech-to-ynab/wiki/Getting-Started) guide.
+
 With this importer, you can import your Revolut Business transactions into YNAB.
 
 **Note: This does not work for personal Revolut accounts, they do not have an API available for that yet**
