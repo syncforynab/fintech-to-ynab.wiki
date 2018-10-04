@@ -32,3 +32,9 @@ To import your Monzo history, just run the following:
 ```bash
 ./bin/import monzo --token [Monzo Token] --monzo_account_id [Monzo Account ID] --ynab_account_id [YNAB Account ID]
 ```
+
+You can run this on Heroku by running:
+
+```bash
+heroku run -a APP_NAME bin/import monzo --token [Monzo Token] --monzo_account_id [Monzo Account ID] --ynab_account_id [YNAB Account ID]
+```
