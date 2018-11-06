@@ -1,3 +1,5 @@
+Setting this up requires quite a bit of work, especially keeping the code up to date. We have built a fully managed version of the app over at https://syncforynab.com
+
 # YNAB Access Token
 
 First of all, you need will to acquire a [YNAB Personal Access Token](https://api.youneedabudget.com/#authentication-overview). You will need this later when setting up Fintech to YNAB.
