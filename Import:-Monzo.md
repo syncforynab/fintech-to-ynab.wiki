@@ -27,7 +27,7 @@ To import your Monzo bank history, you will need a Monzo personal access token, 
 
 **Note:** If you had an old Prepaid Monzo account, make sure you get the account_id from your `uk_retail` account, not the prepaid one
 
-- [Get your YNAB Account ID](https://github.com/scottrobertson/fintech-to-ynab/wiki/YNAB-Account-ID)
+- [Get your YNAB Account ID](https://github.com/fintech-to-ynab/fintech-to-ynab/wiki/YNAB-Account-ID)
 
 To import your Monzo history, just run the following:
 
