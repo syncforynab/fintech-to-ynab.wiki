@@ -69,7 +69,11 @@ You will need to update the fork and Heroku every time you want to deploy the la
 
 ### Docker
 
-We build a [Docker image](https://hub.docker.com/r/fintechtoynab/fintech-to-ynab/) with every push to master, so feel free to use that if you want to host this anywhere yourself. This works on systems like Kubernetes just fine (it's how i run it).
+We build a with every push to master, so feel free to use that if you want to host this anywhere yourself. This works on systems like Kubernetes just fine.
+
+```
+docker pull ghcr.io/syncforynab/fintech-to-ynab:latest
+```
 
 ### Environment Variables
 
