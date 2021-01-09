@@ -4,6 +4,8 @@ We build a with every push to master, so feel free to use that if you want to ho
 docker pull ghcr.io/syncforynab/fintech-to-ynab:latest
 ```
 
+You can then run the web server by running:
+
 ```
 docker run -d \
  -p 3000:3000 \
