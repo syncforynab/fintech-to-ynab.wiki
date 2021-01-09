@@ -10,13 +10,13 @@ There are 2 ways to run Fintech to YNAB, with webhooks and without webhooks.
 
 Webhooks are used by Monzo and Starling to send transactions in real time to Fintech to YNAB. To run this, it needs to be hosted somewhere like Heroku so that Monzo and Starling can reach it.
 
-If you do not want real time transactions, or you don't use Monzo or Starling, you can just run the app locally, and push your transactions into YNAB when you feel like it by running some commands.
+If you do not want real time transactions, you can just run the app locally, and push your transactions into YNAB when you feel like it by running some commands.
 
 ## Without Webhooks
 
 If you just want to use imports and not webhooks from Monzo, then you can just run this locally. You will need [Ruby installed](https://www.ruby-lang.org/en/documentation/installation/), and be able to use [Git](https://help.github.com/articles/cloning-a-repository/)
 
-- Clone the Git repo (`git@github.com:fintech-to-ynab/fintech-to-ynab.git`) 
+- Clone the Git repo (`git@github.com:syncforynab/fintech-to-ynab.git`) 
 - In that directly, run `bundle install` to install all the dependencies
 - Rename `.env.example` to `.env`, and setup all the values you need from below.
 
@@ -66,23 +66,6 @@ This will now tell Heroku to deploy the code from your personal copy of Fintech 
 Once you have updated your fork, Heroku will automatically deploy those changes if you enabled that option. If you did not, just head back over to Heroku and click Deploy. 
 
 You will need to update the fork and Heroku every time you want to deploy the latest version.
-
-### Docker
-
-We build a with every push to master, so feel free to use that if you want to host this anywhere yourself. This works on systems like Kubernetes just fine.
-
-```
-docker pull ghcr.io/syncforynab/fintech-to-ynab:latest
-```
-
-```
-docker run -d \
- -p 3000:3000 \
- -e YNAB_ACCESS_TOKEN="xxxx" \
- -e YNAB_BUDGET_ID="xxxx" \
- -e YNAB_MONZO_ACCOUNT_ID="xxxx" \
- ghcr.io/syncforynab/fintech-to-ynab:latest
-```
 
 ### Environment Variables
 
