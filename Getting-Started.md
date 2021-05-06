@@ -55,13 +55,7 @@ When we push updates, they are not automatically deployed to your Heroku app. He
 - Then click "Connect" next to the repository it found (this is the fork we created earlier)
 - If you wish, you can "Enable Automatic Deployments", which will remove some steps later on
 
-This will now tell Heroku to deploy the code from your personal copy of Fintech to YNAB. However, your fork on Github will not automatically keep in sync with changes from our main repository. For this to happen, you need to update the fork. To do this, you can either follow Github's CLI [help guide](https://help.github.com/articles/syncing-a-fork/), or:
-
-- Go to https://upriver.github.io/
-- Login with Github
-- Select your fork in the "into" box
-- Ensure that the "fintech-to-ynab/fintech-to-ynab" repo is selected in the "from" box
-- Click "pull"
+This will now tell Heroku to deploy the code from your personal copy of Fintech to YNAB. However, your fork on Github will not automatically keep in sync with changes from our main repository. For this to happen, you need to update the fork. To do this, you can (Fetch Upstream)[https://twitter.com/github/status/1390382527588798477].
 
 Once you have updated your fork, Heroku will automatically deploy those changes if you enabled that option. If you did not, just head back over to Heroku and click Deploy. 
 
